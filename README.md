@@ -52,12 +52,12 @@ Cada notebook se abre directamente en Google Colab (con GPU T4):
 
 | Notebook | |
 |---|---|
-| 00 · División por cámara | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/elianpinzas/vision_por_computadora_2_tp_final/blob/main/notebooks/00_division_eventos.ipynb) |
-| 01 · Datos y EDA | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/elianpinzas/vision_por_computadora_2_tp_final/blob/main/notebooks/01_datos_eda.ipynb) |
-| 02a · Experimentos YOLOv8 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/elianpinzas/vision_por_computadora_2_tp_final/blob/main/notebooks/02a_experimentos_yolo.ipynb) |
-| 02 · Entrenamiento YOLOv8 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/elianpinzas/vision_por_computadora_2_tp_final/blob/main/notebooks/02_train_yolov8.ipynb) |
-| 03 · Entrenamiento RT-DETR | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/elianpinzas/vision_por_computadora_2_tp_final/blob/main/notebooks/03_train_rtdetr.ipynb) |
-| 04 · Evaluación | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/elianpinzas/vision_por_computadora_2_tp_final/blob/main/notebooks/04_evaluacion.ipynb) |
+| 00 · División por cámara | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gonza29811/vision_por_computadora_2/blob/main/notebooks/00_division_eventos.ipynb) |
+| 01 · Datos y EDA | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gonza29811/vision_por_computadora_2/blob/main/notebooks/01_datos_eda.ipynb) |
+| 02a · Experimentos YOLOv8 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gonza29811/vision_por_computadora_2/blob/main/notebooks/02a_experimentos_yolo.ipynb) |
+| 02 · Entrenamiento YOLOv8 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gonza29811/vision_por_computadora_2/blob/main/notebooks/02_train_yolov8.ipynb) |
+| 03 · Entrenamiento RT-DETR | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gonza29811/vision_por_computadora_2/blob/main/notebooks/03_train_rtdetr.ipynb) |
+| 04 · Evaluación | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gonza29811/vision_por_computadora_2/blob/main/notebooks/04_evaluacion.ipynb) |
 
 **Orden:** 00 → 01 → 02a → 02 y 03 → 04. Cada notebook se corre con *Entorno de ejecución → Ejecutar todas*; al empezar clona el repo e instala `requirements.txt`.
 
@@ -77,7 +77,7 @@ Cada notebook se abre directamente en Google Colab (con GPU T4):
 
 ## Pesos entrenados
 
-Los pesos (`yolov8_best.pt`, `rtdetr_best.pt`) y sus `results.csv` y `args.yaml` están en las [Releases](https://github.com/elianpinzas/vision_por_computadora_2_tp_final/releases) del repo. El notebook de evaluación y la demo los descargan solos.
+Los pesos (`yolov8_best.pt`, `rtdetr_best.pt`) y sus `results.csv` y `args.yaml` están en las [Releases](https://github.com/gonza29811/vision_por_computadora_2/releases) del repo. El notebook de evaluación y la demo los descargan solos.
 
 ## Integrantes
 

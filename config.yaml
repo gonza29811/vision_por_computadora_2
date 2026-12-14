@@ -80,7 +80,7 @@ eval:
 release:
   # Los pesos entrenados se suben como Release del repo con estos nombres:
   # yolov8_best.pt y rtdetr_best.pt (más sus results.csv y args.yaml)
-  repo: elianpinzas/vision_por_computadora_2_tp_final
+  repo: gonza29811/vision_por_computadora_2
   tag: pesos-v1
 
 paths:
