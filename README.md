@@ -1,6 +1,35 @@
 # Detección de humo de incendios forestales: YOLOv8 vs RT-DETR
 
-Trabajo práctico de **Visión por Computadora II**, Carrera de Especialización en Inteligencia Artificial (CEIA), FIUBA, 2026. Grupo 2.
+Trabajo final de **Visión por Computadora II**, Carrera de Especialización en Inteligencia Artificial (CEIA, FIUBA), 2026. Proyecto grupal de 4 personas.
+
+**El problema:** detectar columnas de humo en imágenes de cámaras fijas de vigilancia forestal, para dar la alerta antes de que el incendio crezca.
+
+**Qué hicimos:** comparamos dos detectores preentrenados en COCO, YOLOv8 (CNN) y RT-DETR (transformer), entrenados en las mismas condiciones. Medimos precisión, velocidad y cuánto rinden con imágenes de otra fuente, sin reentrenar.
+
+**Resultados** (test con cámaras no vistas en el entrenamiento):
+
+| Modelo | mAP50 | F1 | Tiempo por imagen (GPU T4) |
+|---|---|---|---|
+| YOLOv8s | 0,79 | 0,69 | 9 ms (~100 imágenes/s) |
+| RT-DETR-l | 0,96 | 0,95 | 44 ms |
+
+RT-DETR es más preciso; YOLOv8 es unas 5 veces más rápido. Con imágenes de otra fuente (dataset D-Fire), el F1 de los dos cae más de un 80 %.
+
+![Comparación YOLOv8 vs RT-DETR](results/evaluacion_comparacion.png)
+
+**Hallazgo principal: fuga de datos.** El split original del dataset tenía fotos del mismo incendio en entrenamiento y en test, tomadas con minutos de diferencia. Midiendo la posición de las cajas de humo en cada cámara, estimamos que las 737 imágenes son en realidad unos 19 incendios. Con el split original el modelo parecía casi perfecto (F1 0,92); dividiendo por incendio, el F1 real es 0,62.
+
+**Mi aporte (Gonzalo Rodríguez):**
+- Diseño y ejecución de los experimentos de YOLOv8: tamaño del modelo, épocas, fine-tuning frente a feature extraction, SGD frente a AdamW.
+- Entrenamiento final y elección del umbral de confianza.
+- Detección y medición de la fuga de datos.
+- La sección de YOLOv8 del paper (formato IEEE).
+
+**Tecnologías:** Python · PyTorch · Ultralytics (YOLOv8, RT-DETR) · OpenCV · pandas · Google Colab (GPU) · Git/GitHub · LaTeX
+
+📄 [Paper (PDF)](paper/Trabajo_pr%C3%A1ctico_final_VpC_2.pdf) · 📊 [Notebooks](notebooks/)
+
+---
 
 ## Objetivo
 
